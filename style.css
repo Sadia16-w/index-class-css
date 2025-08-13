@@ -1,0 +1,29 @@
+h1{
+
+    background-color: aquamarine;
+    color: brown;
+    text-align: center;
+}
+#prep1{
+    background-color: beige;
+    color: blue;
+    font-size: x-large;
+    text-align: center;
+
+    
+}
+#prep2{
+    background-color: antiquewhite;
+    color: blueviolet;
+    font-size: x-large;
+    text-align: center;
+}
+
+#prep1 span{
+ color:magenta;
+ font-size: 100px;
+}
+#prep2 span{
+    color: green;
+    font-size: 100px;
+}
